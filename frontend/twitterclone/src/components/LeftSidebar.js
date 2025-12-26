@@ -32,7 +32,7 @@ const LeftSidebar = () => {
     <div className='w-[20%]'>
       <div>
         <div>
-          <img className='ml-5' width={"40px"} src="https://w7.pngwing.com/pngs/708/311/png-transparent-icon-logo-twitter-logo-twitter-logo-blue-social-media-area-thumbnail.png" alt="twitter-logo"/>
+          <img className='ml-5' width={"50px"} src="https://bcassetcdn.com/social/rd30jhd58b/preview.png" alt="twitter-logo"/>
         </div>  
         <div className='my-4'>
           <Link to="/" className='flex items-center my-2 px-4 py-2 hover:bg-gray-200 hover:cursor-pointer rounded-full'>
@@ -71,7 +71,7 @@ const LeftSidebar = () => {
             </div>
           <h1 className='font-bold text-lg ml-2'>Logout</h1>
           </div>
-          <button className='px-4 py-2 border-none text-md bg-[#1D9BF0] w-full rounded-full text-white font-bold'>Post</button>
+          <button className='px-4 py-2 border-none text-md bg-[#6b39ef] w-full rounded-full text-white font-bold'>Post</button>
           </div>
           </div>
         </div>

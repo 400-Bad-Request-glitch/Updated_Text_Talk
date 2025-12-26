@@ -53,7 +53,7 @@ setDescription("");
         </div>    
            <div className='flex items-center justify-between p-4 border-b border-gray-300'>
             <div><CiImageOn size="24px" /></div>
-            <button onClick={submitHandler} className='bg-[#109BF0] px-4 py-1 text-lg text-white text-right border-none rounded-full '>Post</button>
+            <button onClick={submitHandler} className='bg-[#6b39ef] px-4 py-1 text-lg text-white text-right border-none rounded-full '>Post</button>
            </div>
 
         
